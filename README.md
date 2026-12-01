@@ -1,5 +1,4 @@
-# 🔔 Windows Sound Library 
-(Notifications, Calls & Alarms)
+# 🔔 Windows Sound Library (Notifications, Calls & Alarms)
 
 A curated collection of Windows system audio—including notification chimes, call ringtones, and alarm melodies—neatly organized and ready for developers, creators, and customization enthusiasts.
 
